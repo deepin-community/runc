@@ -11,3 +11,16 @@
 0011-Compile-against-go-criu-v7.patch
 0012-TestDevicesSetAllow-Skip-test-when-cgroup-file-is-em.patch
 0013-loong64-support.patch
+
+# CVE-2025-31133: /dev/null source not verified during maskedPaths bind-mount
+CVE-2025-31133/0001-internal-sys-add-VerifyInode-helper.patch
+CVE-2025-31133/0002-libct-add-use-isDevNull-verifyDevNull.patch
+CVE-2025-31133/0003-libct-maskPaths-only-ignore-ENOENT-on-mount-dest.patch
+CVE-2025-31133/0004-libct-maskPaths-don-t-rely-on-ENOTDIR-for-mount.patch
+
+# CVE-2025-52565: /dev/console bind-mount source not properly verified
+CVE-2025-52565/0001-internal-linux-add-GetPtyPeer-helper.patch
+CVE-2025-52565/0002-console-use-TIOCGPTPEER-and-harden-dev-console-mount.patch
+
+# CVE-2026-41579: /dev symlinks redirect pre-pivot filesystem mutations
+CVE-2026-41579.patch
